@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "start": "node --use-system-ca node_modules/@gherwin/runner/dist/cli.js serve --config runner.config.json"
+  },
+  "dependencies": {
+    "@gherwin/catalogue": "file:vendor/gherwin-catalogue-0.10.0-rc.1.tgz",
+    "@gherwin/runner": "file:vendor/gherwin-runner-0.10.0-rc.1.tgz",
+    "@gherwin/xray": "file:vendor/gherwin-xray-0.10.0-rc.1.tgz"
+  }
+}

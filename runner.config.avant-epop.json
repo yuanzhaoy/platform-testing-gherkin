@@ -1,0 +1,19 @@
+{
+  "host": "127.0.0.1",
+  "port": 8090,
+  "pollSeconds": 45,
+  "npmRegistry": "https://pkgs.dev.azure.com/darwinpartners/Gherwin/_packaging/gherwin/npm/registry/",
+  "workspaceDir": "workspace",
+  "evidenceDir": "evidence",
+  "keepInstalls": 3,
+  "projects": {
+    "greco": {
+      "name": "GRECO",
+      "lib": { "name": "greco-e2e", "spec": "git+file:///C:/Users/bhma/workspace/greco-e2e#feat/e2e-core" },
+      "jira": { "project": "AGITST" },
+      "xray": { "project": "AGITST", "testPlan": "AGITST-79" },
+      "context": ["Étant donné que je suis connecté à GRECO", "Et que je me trouve sur la vue calendrier"],
+      "env": { "BASE_URL": "https://greco.hisaas-cert.hcuge.ch", "VIDEO_MODE": "on", "WORKERS": "1" }
+    }
+  }
+}

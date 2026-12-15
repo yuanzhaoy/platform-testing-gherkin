@@ -1,0 +1,1349 @@
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 12ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 5ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 6604ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] triggering AGITST-105 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-105) and not @wip
+[runner] fetching from Xray: AGITST-105
+[runner] GET /api/campaigns 200 1ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 2 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ok 1 [chromium] › .features-gen\features\xray\AGITST-105.feature.spec.js:11:3 › Essai pilotage - V2 › Essai pilotage - V2 @TEST_AGITST-105 (10.1s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ok 2 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.8s)
+
+  2 passed (19.5s)
+[runner] evidence kept for AGITST-105
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-118
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] AGITST-118 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] GET / 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 5ms 127.0.0.1
+[runner] GET /favicon.ico 404 0ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3389ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 2968ms 127.0.0.1
+[runner] sleeping 45s
+[runner] greco: AGITST-28 updated from the generator
+[runner] PUT /api/projects/greco/tests/AGITST-28 200 8449ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET /api/projects/greco/tests 200 3549ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3093ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 1925ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 765ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 5ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 2658ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] sleeping 45s
+[runner] greco: AGITST-119 created from the generator
+[runner] POST /api/projects/greco/tests 201 13670ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3558ms 127.0.0.1
+[runner] sleeping 45s
+^C[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 9ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 5ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 5519ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 1ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-105 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-105) and not @wip
+[runner] fetching from Xray: AGITST-105
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 2 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ok 1 [chromium] › .features-gen\features\xray\AGITST-105.feature.spec.js:11:3 › Essai pilotage - V2 › Essai pilotage - V2 @TEST_AGITST-105 (10.6s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ok 2 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.9s)
+
+  2 passed (20.2s)
+[runner] evidence kept for AGITST-105
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-120
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] AGITST-120 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 11ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 7ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /next/ 200 2ms 127.0.0.1
+[runner] GET /next/assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3989ms 127.0.0.1
+[runner] GET / 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /favicon.ico 404 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET /next 302 1ms 127.0.0.1
+[runner] GET /next/ 200 1ms 127.0.0.1
+[runner] GET /next/main-V72XOLM7.js 200 1ms 127.0.0.1
+[runner] GET /next/styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /next/assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3050ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 5ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 5ms 127.0.0.1
+[runner] GET /next/ 200 1ms 127.0.0.1
+[runner] GET /next/main-V72XOLM7.js 200 0ms 127.0.0.1
+[runner] GET /next/styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /next/assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 2796ms 127.0.0.1
+[runner] sleeping 45s
+[runner] greco: AGITST-119 updated from the generator
+[runner] PUT /api/projects/greco/tests/AGITST-119 200 9491ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 4211ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/campaigns 202 795ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-119 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-119) and not @wip
+[runner] fetching from Xray: AGITST-119
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 2 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✘  1 [chromium] › .features-gen\features\xray\AGITST-119.feature.spec.js:11:3 › Je crée un rdv de test2 › Je crée un rdv de test2 @TEST_AGITST-119 (1.5m)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ✓  2 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.6s)
+
+
+  1) [chromium] › .features-gen\features\xray\AGITST-119.feature.spec.js:11:3 › Je crée un rdv de test2 › Je crée un rdv de test2 @TEST_AGITST-119 › Et je choisis le modèle "physiotherapie" 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.pressSequentially: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder(/nom du modèle/i)
+
+
+       at ..\primitives\rdv.primitive.ts:70
+
+      68 |     // attend la fin du chargement avec un délai étendu, puis on resaisit le nom
+      69 |     // une fois si le résultat n'arrive pas, avant de laisser le test échouer.
+    > 70 |     await saisirProgressivement(this.page.champModele, nom);
+         |           ^
+      71 |     try {
+      72 |       await this.attendreResultatModele(nom);
+      73 |     } catch {
+        at saisirProgressivement (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\ui\helpers\autocomplete.helper.js:10:17)
+        at RdvPrimitive.choisirModele (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\primitives\rdv.primitive.ts:70:11)
+        at Object.<anonymous> (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\steps\rdv.steps.ts:89:13)
+        at C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\.features-gen\features\xray\AGITST-119.feature.spec.js:13:5
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\runs\0dc3ee09-36b0-4b54-8890-f2afeb81dbf2\test-results\features-xray-AGITST-119.f-464a4-st2-Je-crée-un-rdv-de-test2-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\runs\0dc3ee09-36b0-4b54-8890-f2afeb81dbf2\test-results\features-xray-AGITST-119.f-464a4-st2-Je-crée-un-rdv-de-test2-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\runs\0dc3ee09-36b0-4b54-8890-f2afeb81dbf2\test-results\features-xray-AGITST-119.f-464a4-st2-Je-crée-un-rdv-de-test2-chromium\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\runs\0dc3ee09-36b0-4b54-8890-f2afeb81dbf2\test-results\features-xray-AGITST-119.f-464a4-st2-Je-crée-un-rdv-de-test2-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\runs\0dc3ee09-36b0-4b54-8890-f2afeb81dbf2\test-results\features-xray-AGITST-119.f-464a4-st2-Je-crée-un-rdv-de-test2-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › .features-gen\features\xray\AGITST-119.feature.spec.js:11:3 › Je crée un rdv de test2 › Je crée un rdv de test2 @TEST_AGITST-119 
+  1 passed (1.7m)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-121
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] AGITST-121 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] GET /api/health 200 0ms 127.0.0.1
+[runner] GET /api/health 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 3ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 0ms 127.0.0.1
+[runner] GET /next/ 200 1ms 127.0.0.1
+[runner] GET /next/assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 7222ms 127.0.0.1
+[runner] sleeping 45s
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 10ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 4390ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /main-H5GOJN5J.js 200 1ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 1ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /favicon.ico 404 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3976ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3178ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 6ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3256ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 250ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] greco: AGITST-125 created from the generator
+[runner] POST /api/projects/greco/tests 201 15735ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3107ms 127.0.0.1
+[runner] POST /api/campaigns 202 626ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-125 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-125) and not @wip
+[runner] fetching from Xray: AGITST-125
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 2 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✓  1 [chromium] › .features-gen\features\xray\AGITST-125.feature.spec.js:11:3 › Greco › Greco @TEST_AGITST-125 (5.6s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ✓  2 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.5s)
+
+  2 passed (13.9s)
+[runner] evidence kept for AGITST-125
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-126
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] AGITST-126 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 4488ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 8ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 10ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 5664ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /main-6R3WLRVJ.js 200 1ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /favicon.ico 404 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3070ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /main-6R3WLRVJ.js 200 0ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 3ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 0ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3013ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 5ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 6739ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] greco: AGITST-128 created from the generator
+[runner] POST /api/projects/greco/tests 201 26935ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3641ms 127.0.0.1
+[runner] POST /api/campaigns 202 674ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-128 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-128) and not @wip
+[runner] fetching from Xray: AGITST-128
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 3 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✓  1 [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:13:5 › Scenario outline › Scenario outline › Exemples: #1 @TEST_AGITST-128 (5.8s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✘  2 [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:17:5 › Scenario outline › Scenario outline › Exemples: #2 @TEST_AGITST-128 (34.7s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ✓  3 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.5s)
+
+
+  1) [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:17:5 › Scenario outline › Scenario outline › Exemples: #2 @TEST_AGITST-128 › Quand j'attends que "Gerco" apparaisse 
+
+    TimeoutError: locator.waitFor: Timeout 30000ms exceeded.
+    Call log:
+      - waiting for getByText('Gerco').first() to be visible
+
+
+      16 |
+      17 |     test('Exemples: #2', { tag: ['@TEST_AGITST-128'] }, async ({ When, page, ui }) => { 
+    > 18 |       await When('j\'attends que "Gerco" apparaisse', null, { page, ui }); 
+         |       ^
+      19 |     });
+      20 |
+      21 |   });
+        at UiPrimitive.attendreApparition (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\ui\ui.primitive.js:120:14)
+        at Object.<anonymous> (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\steps\ui.steps.js:154:18)
+        at C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\.features-gen\features\xray\AGITST-128.feature.spec.js:18:7
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\runs\7818eed9-2514-44b7-aa3e-e156e22e7472\test-results\features-xray-AGITST-128.f-5f5bc-Scenario-outline-Exemples-2-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\runs\7818eed9-2514-44b7-aa3e-e156e22e7472\test-results\features-xray-AGITST-128.f-5f5bc-Scenario-outline-Exemples-2-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\runs\7818eed9-2514-44b7-aa3e-e156e22e7472\test-results\features-xray-AGITST-128.f-5f5bc-Scenario-outline-Exemples-2-chromium\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\runs\7818eed9-2514-44b7-aa3e-e156e22e7472\test-results\features-xray-AGITST-128.f-5f5bc-Scenario-outline-Exemples-2-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\runs\7818eed9-2514-44b7-aa3e-e156e22e7472\test-results\features-xray-AGITST-128.f-5f5bc-Scenario-outline-Exemples-2-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:17:5 › Scenario outline › Scenario outline › Exemples: #2 @TEST_AGITST-128 
+  2 passed (49.7s)
+[runner] evidence kept for AGITST-128
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-129
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] AGITST-129 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3128ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 6ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 10ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 6012ms 127.0.0.1
+[runner] sleeping 45s
+[runner] triggering AGITST-128 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-128) and not @wip
+[runner] fetching from Xray: AGITST-128
+
+Running 3 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /main-6R3WLRVJ.js 200 1ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3222ms 127.0.0.1
+  ✘  1 [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:13:5 › Scenario outline › Scenario outline › Exemples: #1 @TEST_AGITST-128 (36.6s)
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+  ✓  2 [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:17:5 › Scenario outline › Scenario outline › Exemples: #2 @TEST_AGITST-128 (6.3s)
+[cleanup] registry empty, nothing to delete
+  ✓  3 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.5s)
+
+
+  1) [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:13:5 › Scenario outline › Scenario outline › Exemples: #1 @TEST_AGITST-128 › Quand j'attends que "Gerco" apparaisse 
+
+    TimeoutError: locator.waitFor: Timeout 30000ms exceeded.
+    Call log:
+      - waiting for getByText('Gerco').first() to be visible
+
+
+      12 |
+      13 |     test('Exemples: #1', { tag: ['@TEST_AGITST-128'] }, async ({ When, page, ui }) => { 
+    > 14 |       await When('j\'attends que "Gerco" apparaisse', null, { page, ui }); 
+         |       ^
+      15 |     });
+      16 |
+      17 |     test('Exemples: #2', { tag: ['@TEST_AGITST-128'] }, async ({ When, page, ui }) => { 
+        at UiPrimitive.attendreApparition (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\ui\ui.primitive.js:120:14)
+        at Object.<anonymous> (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\steps\ui.steps.js:154:18)
+        at C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\.features-gen\features\xray\AGITST-128.feature.spec.js:14:7
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\runs\656fff86-f12c-40a6-a5df-f967d445e823\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\runs\656fff86-f12c-40a6-a5df-f967d445e823\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\runs\656fff86-f12c-40a6-a5df-f967d445e823\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\runs\656fff86-f12c-40a6-a5df-f967d445e823\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\runs\656fff86-f12c-40a6-a5df-f967d445e823\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:13:5 › Scenario outline › Scenario outline › Exemples: #1 @TEST_AGITST-128 
+  2 passed (53.8s)
+[runner] evidence kept for AGITST-128
+[runner] results imported in AGITST-130
+[runner] AGITST-130 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3557ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] greco: AGITST-128 updated from the generator
+[runner] PUT /api/projects/greco/tests/AGITST-128 200 11876ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET /api/projects/greco/tests 200 4149ms 127.0.0.1
+[runner] POST /api/campaigns 202 623ms 127.0.0.1
+[runner] GET /api/campaigns 200 1ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-128 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-128) and not @wip
+[runner] fetching from Xray: AGITST-128
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 3 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✘  1 [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:13:5 › Scenario outline › Scenario outline › Exemples: #1 @TEST_AGITST-128 (36.8s)
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✓  2 [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:17:5 › Scenario outline › Scenario outline › Exemples: #2 @TEST_AGITST-128 (5.3s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ✓  3 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.6s)
+
+
+  1) [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:13:5 › Scenario outline › Scenario outline › Exemples: #1 @TEST_AGITST-128 › Quand j'attends que "Gerco" apparaisse 
+
+    TimeoutError: locator.waitFor: Timeout 30000ms exceeded.
+    Call log:
+      - waiting for getByText('Gerco').first() to be visible
+
+
+      12 |
+      13 |     test('Exemples: #1', { tag: ['@TEST_AGITST-128'] }, async ({ When, page, ui }) => { 
+    > 14 |       await When('j\'attends que "Gerco" apparaisse', null, { page, ui }); 
+         |       ^
+      15 |     });
+      16 |
+      17 |     test('Exemples: #2', { tag: ['@TEST_AGITST-128'] }, async ({ When, page, ui }) => { 
+        at UiPrimitive.attendreApparition (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\ui\ui.primitive.js:120:14)
+        at Object.<anonymous> (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\steps\ui.steps.js:154:18)
+        at C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\.features-gen\features\xray\AGITST-128.feature.spec.js:14:7
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\runs\01b616e1-3451-4fa0-ac35-bb4dac13414a\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\runs\01b616e1-3451-4fa0-ac35-bb4dac13414a\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\runs\01b616e1-3451-4fa0-ac35-bb4dac13414a\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\runs\01b616e1-3451-4fa0-ac35-bb4dac13414a\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\runs\01b616e1-3451-4fa0-ac35-bb4dac13414a\test-results\features-xray-AGITST-128.f-6a682-Scenario-outline-Exemples-1-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:13:5 › Scenario outline › Scenario outline › Exemples: #1 @TEST_AGITST-128 
+  2 passed (51.6s)
+[runner] evidence kept for AGITST-128
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-131
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] AGITST-131 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 10ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 4188ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /main-PQVHL5PB.js 200 1ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 5ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 0ms 127.0.0.1
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 3ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 0ms 127.0.0.1
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 3ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /main-PQVHL5PB.js 200 0ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 4034ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 8ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 7ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3773ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] greco: AGITST-128 updated from the generator
+[runner] PUT /api/projects/greco/tests/AGITST-128 200 7448ms 127.0.0.1
+[runner] POST /api/campaigns 202 495ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 2575ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-128 (a-lancer)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-128) and not @wip
+[runner] fetching from Xray: AGITST-128
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 2 tests using 1 worker
+
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✘  1 [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:6:3 › Essai préconditions › Essai préconditions @TEST_AGITST-128 (34.3s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ✓  2 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.5s)
+
+
+  1) [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:6:3 › Essai préconditions › Essai préconditions @TEST_AGITST-128 › Quand j'attends que "Greco" apparaisse 
+
+    TimeoutError: locator.waitFor: Timeout 30000ms exceeded.
+    Call log:
+      - waiting for getByText('Greco').first() to be visible
+
+
+       5 |
+       6 |   test('Essai préconditions', { tag: ['@TEST_AGITST-128'] }, async ({ When, page, ui }) => { 
+    >  7 |     await When('j\'attends que "Greco" apparaisse', null, { page, ui }); 
+         |     ^
+       8 |   });
+       9 |
+      10 | });
+        at UiPrimitive.attendreApparition (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\ui\ui.primitive.js:120:14)
+        at Object.<anonymous> (C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\node_modules\@gherwin\core\dist\steps\ui.steps.js:154:18)
+        at C:\gherwin-runner\workspace\greco\9c7477cdacc91ca4b26ff9253c13bc88285ba252\lib\.features-gen\features\xray\AGITST-128.feature.spec.js:7:5
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\runs\ecb72789-2c65-4b3b-bc98-a2763bb5a5db\test-results\features-xray-AGITST-128.f-154c7-ditions-Essai-préconditions-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\runs\ecb72789-2c65-4b3b-bc98-a2763bb5a5db\test-results\features-xray-AGITST-128.f-154c7-ditions-Essai-préconditions-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\runs\ecb72789-2c65-4b3b-bc98-a2763bb5a5db\test-results\features-xray-AGITST-128.f-154c7-ditions-Essai-préconditions-chromium\error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\runs\ecb72789-2c65-4b3b-bc98-a2763bb5a5db\test-results\features-xray-AGITST-128.f-154c7-ditions-Essai-préconditions-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\runs\ecb72789-2c65-4b3b-bc98-a2763bb5a5db\test-results\features-xray-AGITST-128.f-154c7-ditions-Essai-préconditions-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:6:3 › Essai préconditions › Essai préconditions @TEST_AGITST-128 
+  1 passed (42.3s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-132
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] AGITST-132 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/projects/greco/validate 200 3603ms 127.0.0.1
+[runner] greco: AGITST-128 updated from the generator
+[runner] PUT /api/projects/greco/tests/AGITST-128 200 6982ms 127.0.0.1
+[runner] POST /api/campaigns 202 470ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3687ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-128 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] scope: (@TEST_AGITST-128) and not @wip
+[runner] fetching from Xray: AGITST-128
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 2 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✓  1 [chromium] › .features-gen\features\xray\AGITST-128.feature.spec.js:6:3 › Essai préconditions › Essai préconditions @TEST_AGITST-128 (5.4s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ✓  2 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.5s)
+
+  2 passed (12.2s)
+[runner] evidence kept for AGITST-128
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-133
+[runner] AGITST-133 attached to plan AGITST-79
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 10ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3686ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 1ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 1ms 127.0.0.1
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /chunk-2NFLSA4Y.js 200 0ms 127.0.0.1
+[runner] GET /main-JQFRB2L7.js 200 0ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 5ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 0ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 8ms 127.0.0.1
+[runner] POST /api/projects/greco/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET /next 404 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 3ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 2829ms 127.0.0.1
+[runner] sleeping 45s
+[runner] the API asks for a sign-in, with the tokens of http://127.0.0.1:8181/realms/essai
+[runner] listening on http://127.0.0.1:8090
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 1ms 127.0.0.1
+[runner] GET /assets/config.json 200 2ms 127.0.0.1
+[runner] GET /api/projects 401 0ms 127.0.0.1
+[runner] sign-in: token refused (ERR_JWS_SIGNATURE_VERIFICATION_FAILED)
+[runner] GET /api/projects 401 23ms 127.0.0.1
+[runner] GET /api/projects 403 1ms 127.0.0.1 expert
+[runner] GET /api/projects 200 1ms 127.0.0.1 expert
+[runner] GET /api/projects/greco/catalogue 200 9ms 127.0.0.1 expert
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /main-JQFRB2L7.js 200 1ms 127.0.0.1
+[runner] GET /chunk-2NFLSA4Y.js 200 0ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /chunk-VVFAZATL.js 200 0ms 127.0.0.1
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /api/projects 200 1ms 127.0.0.1 expert
+[runner] GET /api/projects/greco/catalogue 200 5ms 127.0.0.1 expert
+[runner] GET /api/projects/greco/tests 200 5366ms 127.0.0.1 expert
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /chunk-2NFLSA4Y.js 200 1ms 127.0.0.1
+[runner] GET /main-JQFRB2L7.js 200 0ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /chunk-VVFAZATL.js 200 0ms 127.0.0.1
+[runner] GET / 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /api/projects 200 1ms 127.0.0.1 expert
+[runner] GET /api/projects/greco/catalogue 200 5ms 127.0.0.1 expert
+[runner] GET /api/projects/greco/tests 200 7ms 127.0.0.1 expert
+[runner] GET / 200 0ms 127.0.0.1
+[runner] GET /chunk-2NFLSA4Y.js 200 0ms 127.0.0.1
+[runner] GET /main-JQFRB2L7.js 200 0ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /chunk-VVFAZATL.js 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET / 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 0ms 127.0.0.1
+[runner] GET /api/projects 200 2ms 127.0.0.1 expert
+[runner] GET /api/projects/greco/catalogue 200 3ms 127.0.0.1 expert
+[runner] GET /api/projects/greco/tests 200 2536ms 127.0.0.1 expert
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 10ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 3555ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /chunk-2NFLSA4Y.js 200 1ms 127.0.0.1
+[runner] GET /main-JQFRB2L7.js 200 0ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /.well-known/appspecific/com.chrome.devtools.json 404 1ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET /api/projects/greco/tests 200 8785ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] listening on http://127.0.0.1:8090
+[runner] sleeping 45s
+609264ea9d6ef1ff27f1f4099138f9a78744e610	refs/heads/feat/gherwin-core
+[runner] epop-e2e 609264ea9d6ef1ff27f1f4099138f9a78744e610 already installed
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/health 200 10ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 5ms 127.0.0.1
+[runner] GET /api/projects/epop/catalogue 200 3ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET / 200 3ms 127.0.0.1
+[runner] GET /assets/config.json 200 1ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 4134ms 127.0.0.1
+[runner] GET /api/projects/epop/tests 200 1168ms 127.0.0.1
+[runner] GET /api/campaigns 200 1ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-135 (a-lancer)
+9c7477cdacc91ca4b26ff9253c13bc88285ba252	refs/heads/feat/e2e-core
+[runner] greco-e2e 9c7477cdacc91ca4b26ff9253c13bc88285ba252 already installed
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] scope: (@TEST_AGITST-105) and not @wip
+[runner] fetching from Xray: AGITST-105
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 2 tests using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✓  1 [chromium] › .features-gen\features\xray\AGITST-105.feature.spec.js:6:3 › Essai pilotage - V2 › Essai pilotage - V2 @TEST_AGITST-105 (9.6s)
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[cleanup] registry empty, nothing to delete
+  ✓  2 [cleanup] › tests\teardown\cleanup.teardown.ts:38:1 › cleanup created appointments (2.6s)
+
+  2 passed (17.7s)
+[runner] evidence kept for AGITST-105
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-135
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] GET / 200 1ms 127.0.0.1
+[runner] GET /chunk-2NFLSA4Y.js 200 1ms 127.0.0.1
+[runner] GET /main-JQFRB2L7.js 200 0ms 127.0.0.1
+[runner] GET /styles-UOBPKC5H.css 200 0ms 127.0.0.1
+[runner] GET /assets/config.json 200 0ms 127.0.0.1
+[runner] GET /api/projects 200 0ms 127.0.0.1
+[runner] GET /favicon.ico 404 0ms 127.0.0.1
+[runner] GET /api/projects/greco/catalogue 200 4ms 127.0.0.1
+[runner] GET /api/projects/greco/tests 200 2768ms 127.0.0.1
+[runner] sleeping 45s
+[runner] GET /api/projects/epop/catalogue 200 3ms 127.0.0.1
+[runner] GET /api/projects/epop/tests 200 1049ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/epop/validate 200 9ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/epop/validate 200 1224ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/epop/validate 200 4420ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 4ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] POST /api/projects/epop/validate 200 1292ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 5ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] POST /api/projects/epop/validate 200 3ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/projects/epop/validate 200 1804ms 127.0.0.1
+[runner] epop: AGITST-136 created from the generator
+[runner] POST /api/projects/epop/tests 201 24523ms 127.0.0.1
+[runner] GET /api/projects/epop/tests 200 2088ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] POST /api/campaigns 202 562ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] triggering AGITST-136 (a-lancer)
+609264ea9d6ef1ff27f1f4099138f9a78744e610	refs/heads/feat/gherwin-core
+[runner] epop-e2e 609264ea9d6ef1ff27f1f4099138f9a78744e610 already installed
+[runner] scope: (@TEST_AGITST-136) and not @wip
+[runner] fetching from Xray: AGITST-136
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+
+Running 1 test using 1 worker
+
+[bdd] starting worker - playwright 1.62.1 / playwright-bdd 9.2.0
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+  ✓  1 [chromium] › .features-gen\features\xray\AGITST-136.feature.spec.js:6:3 › Essai ePOP › Essai ePOP @TEST_AGITST-136 (7.1s)
+
+  1 passed (10.6s)
+[runner] evidence kept for AGITST-136
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] results imported in AGITST-137
+[runner] AGITST-137 attached to plan AGITST-134
+[runner] sleeping 45s
+[runner] GET /api/campaigns 200 0ms 127.0.0.1
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
+[runner] sleeping 45s
