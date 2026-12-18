@@ -1,3 +1,4 @@
 .env
 evidence/
 workspace/
+node_modules/

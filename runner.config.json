@@ -11,7 +11,7 @@
       "name": "GRECO",
       "lib": {
         "name": "greco-e2e",
-        "spec": "git+file:///C:/Users/bhma/workspace/greco-e2e#feat/e2e-core"
+        "spec": "git+file:///C:/Users/yuaz/IdeaProject/2026/12/greco-e2e"
       },
       "jira": {
         "project": "AGITST"
@@ -34,7 +34,7 @@
       "name": "ePOP",
       "lib": {
         "name": "epop-e2e",
-        "spec": "git+file:///C:/Users/bhma/workspace/epop-e2e#feat/gherwin-core"
+        "spec": "git+file:///C:/Users/yuaz/IdeaProject/2026/12/epop-e2e"
       },
       "jira": {
         "project": "AGITST"
